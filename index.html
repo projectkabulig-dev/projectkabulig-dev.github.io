@@ -64,6 +64,21 @@ body{font-family:'Nunito',sans-serif;background:var(--bg-light);color:var(--navy
 @keyframes panelFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 footer{margin-left:var(--sidebar-w)}
 
+
+/* ===== MOBILE HERO (polish 2026-12-19) ===== */
+@media(max-width:680px){
+  .hero{padding:2rem 1.25rem 2.25rem}
+  .hero-brand{flex-wrap:nowrap!important;gap:14px!important;margin-bottom:1rem!important}
+  .hero-brand .hero-seal{width:84px!important;height:84px!important}
+  .hero-word>div:first-child{letter-spacing:3px!important;font-size:.85rem!important}
+  .hero-word>div:last-child{font-size:2.6rem!important;letter-spacing:2px!important}
+  .hero-mascot-wrap{flex-wrap:wrap!important;margin-top:1.25rem!important;gap:20px!important}
+  .hero-mascot-wrap .hero-mascot{padding-top:60px;flex-basis:auto}
+  .hero-mascot-wrap .hero-mascot img{max-width:150px;height:auto}
+  .hero h1{font-size:1.65rem}
+  .hero p{font-size:.98rem;margin-bottom:1.25rem}
+  .hero-btns .btn-gold,.hero-btns .btn-outline{flex:1 1 140px}
+}
 @media(max-width:900px){
   .topbar{display:flex}
   .sidebar{transform:translateX(-100%);transition:transform 0.25s ease;box-shadow:8px 0 24px rgba(0,0,0,0.3)}
@@ -310,9 +325,9 @@ footer strong{color:var(--gold-light)}
 <!-- HERO -->
 <section class="hero" id="hero" data-panel="home">
   <div class="hero-tag">Romblon - CID Mathematics</div>
-  <div style="display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,36px);flex-wrap:wrap;margin-bottom:1.25rem">
-    <img src="images/kabulig-logo-seal.png" alt="Project KABULIG official seal" style="width:clamp(90px,14vw,160px);height:clamp(90px,14vw,160px);flex-shrink:0">
-    <div style="text-align:left">
+  <div class="hero-brand" style="display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,36px);flex-wrap:wrap;margin-bottom:1.25rem">
+    <img class="hero-seal" src="images/opt/logo-seal.webp" alt="Project KABULIG official seal" width="160" height="160" style="width:clamp(90px,14vw,160px);height:clamp(90px,14vw,160px);flex-shrink:0">
+    <div class="hero-word" style="text-align:left">
       <div style="font-family:'Outfit',sans-serif;font-size:clamp(1rem,3vw,1.2rem);font-weight:700;color:rgba(255,255,255,0.45);letter-spacing:4px;text-transform:uppercase;margin-bottom:0.3rem">Project</div>
       <div style="font-family:'Outfit',sans-serif;font-size:clamp(3rem,9vw,7rem);font-weight:900;color:var(--gold-light);line-height:1;letter-spacing:3px">KABULIG</div>
     </div>
@@ -328,7 +343,7 @@ footer strong{color:var(--gold-light)}
     </div>
     <div class="hero-mascot">
       <div class="speech-bubble">Hi! I am KABULIG developed by Sir Dyon. How can I help you?</div>
-      <img src="images/kabulig-mascot.png" alt="KABULIG the mascot waving hello" loading="eager">
+      <img src="images/opt/mascot.webp" alt="KABULIG the mascot waving hello" width="560" height="840" decoding="async">
     </div>
   </div>
 </section>
@@ -352,7 +367,7 @@ footer strong{color:var(--gold-light)}
       <p>All outputs are <strong>AI-Assisted, not AI-Generated</strong> - validated by educators and fully aligned with DepEd standards. The teacher remains in control. KABULIG simply helps.</p>
     </div>
     <div class="pillars">
-      <img src="images/kabulig-logo-seal.png" alt="Project KABULIG official seal" style="width:150px;height:150px;display:block;margin:0 auto 1.5rem">
+      <img src="images/opt/logo-seal.webp" alt="Project KABULIG official seal" width="150" height="150" loading="lazy" decoding="async" style="width:150px;height:150px;display:block;margin:0 auto 1.5rem">
       <div class="pillar"><strong>Assessment</strong><span>RMA, DUNT, SHS LNA, JHS Numeracy dashboards</span></div>
       <div class="pillar"><strong>Instruction</strong><span>Interactive HTML math apps for Grades 1-11</span></div>
       <div class="pillar"><strong>Intervention</strong><span>ARAL Program, BBB, SNED/KABULIG IEPs and ALPs</span></div>
@@ -409,13 +424,13 @@ footer strong{color:var(--gold-light)}
     <div class="section-sub">Browser-based tools - no installation needed. Works on any device.</div>
     <div class="tools-grid">
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Bawat Bata Bumibilang (BBB)</h3>
         <p>16-session numeracy intervention app for Grade 1-3 struggling learners under the ARAL Program.</p>
         <span class="tag tag-dev">In Development</span>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Reading App</h3>
         <p>Interactive read-aloud tool supporting literacy integration in mathematics classrooms. Available in two versions.</p>
         <span class="tag tag-live">Live</span>
@@ -425,25 +440,25 @@ footer strong{color:var(--gold-light)}
         </div>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Tindahan ni Lola</h3>
         <p>Virtual store math game teaching money concepts and basic operations in a Filipino context.</p>
         <span class="tag tag-live">Live</span>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Algebra Tiles Lab</h3>
         <p>Digital manipulatives for algebra - visualizing equations and polynomial operations.</p>
         <span class="tag tag-live">Live</span>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>FractionLab</h3>
         <p>Interactive fraction model builder for elementary and junior high school learners.</p>
         <span class="tag tag-live">Live</span>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Bukid ng Pagpaparami (Area Model)</h3>
         <p>Interactive area model multiplication tool with Concrete-Representational-Abstract modes, built for Grade 3 and up.</p>
         <span class="tag tag-live">Live</span>
@@ -452,7 +467,7 @@ footer strong{color:var(--gold-light)}
         </div>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Factor Lab</h3>
         <p>Eight interactive machines that turn tricky polynomials into easy, step-by-step factoring wins - built for Grade 8-10 Math learners.</p>
         <span class="tag tag-live">Live</span>
@@ -461,7 +476,7 @@ footer strong{color:var(--gold-light)}
         </div>
       </div>
       <div class="tool-card">
-        <div class="tool-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="tool-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Mathematics Instructional Supervision and TA Support System</h3>
         <p>AI-assisted supervision tool for Math teachers and observers (School Heads, Master Teachers) - submit a short report and get personalized feedback, informed by RMA/ELLNA/DUNT data. Built especially for schools that are far and hard to visit and observe in person.</p>
         <span class="tag tag-live">Live</span>
@@ -485,37 +500,37 @@ footer strong{color:var(--gold-light)}
     <h3 style="font-family:'Outfit',sans-serif;font-size:14px;font-weight:800;color:var(--navy);letter-spacing:0.5px;margin:0 0 -0.5rem;text-transform:uppercase">📖 MathSTORY Book 1</h3>
     <div class="mathstory-grid">
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/pawpagong-thumb.png" alt="Si Paw Pagong at si Rabi Kuneho"></div>
+        <div class="mathstory-cover"><img src="images/opt/pawpagong-thumb.webp" alt="Si Paw Pagong at si Rabi Kuneho" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Si Paw Pagong at si Rabi Kuneho</h3>
         <p>Isinulat ni: Genelyn M. Cano<br>Iginuhit ni: Albert Xavier M. Merano</p>
         <a href="https://tinyurl.com/mathstoryv1" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/maria-thumb.png" alt="Ang Masipag na si Maria"></div>
+        <div class="mathstory-cover"><img src="images/opt/maria-thumb.webp" alt="Ang Masipag na si Maria" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Ang Masipag na si Maria</h3>
         <p>Isinulat ni: Rogelio B. Candido Jr.<br>Iginuhit ni: Albert Xavier M. Merano</p>
         <a href="https://tinyurl.com/mathstoryv1" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/nakahihigit-thumb.png" alt="Sino ang Mas Nakahihigit"></div>
+        <div class="mathstory-cover"><img src="images/opt/nakahihigit-thumb.webp" alt="Sino ang Mas Nakahihigit" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Sino ang Mas Nakahihigit</h3>
         <p>Isinulat ni: Elizabeth B. Pasion<br>Iginuhit ni: Albert Xavier M. Merano</p>
         <a href="https://tinyurl.com/mathstoryv1" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/bakasyon-thumb.png" alt="Bakasyon Na"></div>
+        <div class="mathstory-cover"><img src="images/opt/bakasyon-thumb.webp" alt="Bakasyon Na" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Bakasyon Na</h3>
         <p>Isinulat ni: Analy F. Bete<br>Iginuhit ni: Albert Xavier M. Merano</p>
         <a href="https://tinyurl.com/mathstoryv1" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/diding-thumb.png" alt="Ang mga Pananim ni Diding"></div>
+        <div class="mathstory-cover"><img src="images/opt/diding-thumb.webp" alt="Ang mga Pananim ni Diding" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Ang mga Pananim ni Diding</h3>
         <p>Isinulat ni: Maribel Relox<br>Iginuhit ni: Albert Xavier M. Merano</p>
         <a href="https://tinyurl.com/mathstoryv1" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/basura-thumb.png" alt="Basura"></div>
+        <div class="mathstory-cover"><img src="images/opt/basura-thumb.webp" alt="Basura" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Basura</h3>
         <p>Isinulat ni: Rinelie D. Ediesca<br>Iginuhit ni: Adrian M. Cebu</p>
         <a href="https://tinyurl.com/mathstoryv1" class="mathstory-btn">Basahin →</a>
@@ -525,37 +540,37 @@ footer strong{color:var(--gold-light)}
     <h3 style="font-family:'Outfit',sans-serif;font-size:14px;font-weight:800;color:var(--navy);letter-spacing:0.5px;margin:2.5rem 0 -0.5rem;text-transform:uppercase">📖 MathSTORY Book 2</h3>
     <div class="mathstory-grid">
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/teta-thumb.png" alt="Ang Kwenta ni Teta"></div>
+        <div class="mathstory-cover"><img src="images/opt/teta-thumb.webp" alt="Ang Kwenta ni Teta" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Ang Kwenta ni Teta</h3>
         <p>Isinulat ni: Marjorie M. Rioja<br>Iginuhit ni: Marjorie M. Rioja</p>
         <a href="https://tinyurl.com/mathstoryv2" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/magpipinsan-thumb.png" alt="Ang Magpipinsan"></div>
+        <div class="mathstory-cover"><img src="images/opt/magpipinsan-thumb.webp" alt="Ang Magpipinsan" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Ang Magpipinsan</h3>
         <p>Isinulat ni: Sally F. Atiga<br>Iginuhit ni: Marjorie M. Rioja</p>
         <a href="https://tinyurl.com/mathstoryv2" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/higitpasapera-thumb.png" alt="Higit pa sa Pera"></div>
+        <div class="mathstory-cover"><img src="images/opt/higitpasapera-thumb.webp" alt="Higit pa sa Pera" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Higit pa sa Pera</h3>
         <p>Isinulat ni: Leonalyn I. Gal<br>Iginuhit ni: Maria Czarina F. Maham</p>
         <a href="https://tinyurl.com/mathstoryv2" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/potpot-thumb.png" alt="Si Potpot ang Batang Masinop"></div>
+        <div class="mathstory-cover"><img src="images/opt/potpot-thumb.webp" alt="Si Potpot ang Batang Masinop" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Si Potpot ang Batang Masinop</h3>
         <p>Isinulat ni: Eula F. Gervacio<br>Iginuhit ni: Maria Czarina F. Maham</p>
         <a href="https://tinyurl.com/mathstoryv2" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/baste-thumb.png" alt="Si Baste at ang Mabait Niyang Lola"></div>
+        <div class="mathstory-cover"><img src="images/opt/baste-thumb.webp" alt="Si Baste at ang Mabait Niyang Lola" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Si Baste at ang Mabait Niyang Lola</h3>
         <p>Isinulat ni: Reyneth F. Ancheta<br>Iginuhit ni: Wendell Falo</p>
         <a href="https://tinyurl.com/mathstoryv2" class="mathstory-btn">Basahin →</a>
       </div>
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/koolit-thumb.png" alt="Si Koolit Mangungupit"></div>
+        <div class="mathstory-cover"><img src="images/opt/koolit-thumb.webp" alt="Si Koolit Mangungupit" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Si Koolit Mangungupit</h3>
         <p>Isinulat ni: Jennifer D. Galicia<br>Iginuhit ni: Jennifer D. Galicia</p>
         <a href="https://tinyurl.com/mathstoryv2" class="mathstory-btn">Basahin →</a>
@@ -565,7 +580,7 @@ footer strong{color:var(--gold-light)}
     <h3 style="font-family:'Outfit',sans-serif;font-size:14px;font-weight:800;color:var(--navy);letter-spacing:0.5px;margin:2.5rem 0 -0.5rem;text-transform:uppercase">📖 MathSTORY Book 3</h3>
     <div class="mathstory-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,240px))">
       <div class="mathstory-card">
-        <div class="mathstory-cover"><img src="images/namalengke-thumb.jpg" alt="Namalengke si Nena"></div>
+        <div class="mathstory-cover"><img src="images/opt/namalengke-thumb.webp" alt="Namalengke si Nena" width="480" height="680" loading="lazy" decoding="async"></div>
         <h3>Namalengke si Nena</h3>
         <p>Isang kwentong addition para sa Grade 2-3. Sumama kay Nena at Nanay sa palengke habang natututo ng pagdaragdag.</p>
         <a href="https://tinyurl.com/namalengkesinena" class="mathstory-btn">Basahin →</a>
@@ -973,13 +988,13 @@ footer strong{color:var(--gold-light)}
     <div class="section-sub">Division-level and nationwide assessment tools to track learner numeracy performance across all key stages.</div>
     <div class="assess-grid">
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Rapid Mathematics Assessment (RMA)</h3>
         <p>A <strong>DepEd Central Office nationwide</strong> numeracy assessment tool covering Key Stages 1, 2, and 3. Designed to measure learner performance and guide targeted intervention across all schools in the Philippines.</p>
         <a href="https://tinyurl.com/4e83yv6j" class="assess-btn">Open RMA Tool</a>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Division Unified Numeracy Test (DUNT)</h3>
         <p>Romblon's division-wide numeracy assessment system powered by <strong>Isla Numerika</strong> - a gamified platform with Google Sheets backend for real-time monitoring across 13 island districts.</p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
@@ -1186,91 +1201,91 @@ footer strong{color:var(--gold-light)}
     <div class="section-sub">Copy-paste ready AI prompts for teachers and school heads — validated, DepEd-aligned, and designed for the Philippine classroom context.</div>
     <div class="numeracy-grid">
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>KABULIG Learning Packet Generator</h3>
         <span class="mp-badge">HINGA at HINAY Edition · v2.6</span>
         <p style="margin-top:8px">Generates a print-ready, self-instructional Learning Packet (Word document) from a Learning Competency — for classes affected by suspensions or distance learning. Grades 1–3 auto-resolve to HINAY; Grades 4–12 auto-resolve to HINGA.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('KABULIG Learning Packet Generator')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>ARAL Math Activity Sheet Master Prompt</h3>
         <span class="mp-badge">ARAL-Math Tutor Orientation-Aligned · v4.0</span>
         <p style="margin-top:8px">5-stage AI-assisted generator for small-group, 30-minute ARAL Mathematics activity sheets for Emerging learners (max 5) — now built on the ARAL-Math tutor principles: gap tracing, guided questions instead of lecturing, mini-ladder practice, Hanapin ang Mali, ★△○ marking, and an upside-down hint strip. Output is a print-ready 3-page A4 sheet with a Tutor Page. <strong>Opens as a page with a Copy button.</strong></p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('ARAL Math Activity Sheet Master Prompt')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Mentoring and Coaching TA Plan Generator</h3>
         <span class="mp-badge">KS1 Instructional Support · v1.0</span>
         <p style="margin-top:8px">Converts classroom observation notes into a literacy- and numeracy-focused Technical Assistance Plan for Key Stage 1 teachers — every activity classified as Mentoring, Coaching, or Both, aligned with DM-OUHRODI-2026-2055.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('Mentoring and Coaching TA Plan Generator')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Instructional Supervisory Plan Generator</h3>
         <span class="mp-badge">School Heads Edition · v2.1</span>
         <p style="margin-top:8px">Analyzes teachers' Individual Development Plans (IDPs) aligned with the PPST and generates a Whole-Year Instructional Supervisory Plan — separates Instructional Supervision from Professional Development activities, with Supervision Capacity Control (max 3–4 teachers/month) for a realistic, implementable plan.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('Instructional Supervisory Plan Generator')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Classroom Observation Tool (COT) Rating Generator</h3>
         <span class="mp-badge">PPST-Aligned · v7h</span>
         <p style="margin-top:8px">Rates classroom observation notes against the PPST-based COT rubric (Domains 1–5, 21 indicators, Beginning to Distinguished) using strict evidence-based rules — no inferred ratings, no summary-based scoring. <strong>Includes 2 files:</strong> the master prompt (paste into Claude) and the official CO Indicators PDF (attach in Claude alongside the prompt — it's required as reference input).</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('Classroom Observation Tool (COT) Rating Generator')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>RMA-Based Intervention Generator (KS1)</h3>
         <span class="mp-badge">Grades 1–3 · v1.4</span>
         <p style="margin-top:8px">Paste actual Rapid Mathematics Assessment (RMA) Key Stage 1 results (individual or class summary) and get an evidence-based, tiered intervention plan mapped to specific learning competencies — aligned with RA 12028 (Bawat Bata Bilang Act) and the ARAL Program.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('RMA-Based Intervention Generator (KS1)')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>RMA-Based Intervention Generator (KS2)</h3>
         <span class="mp-badge">Grades 4–6 · v1.0</span>
         <p style="margin-top:8px">Paste actual RMA Key Stage 2 results (individual rows or class/school summary rollups) and get an evidence-based, tiered intervention plan mapped to specific test items and learning competencies across Grades 4–6.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('RMA-Based Intervention Generator (KS2)')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>RMA-Based Intervention Generator (KS3)</h3>
         <span class="mp-badge">Grades 7–10 · v1.0</span>
         <p style="margin-top:8px">Paste actual RMA Key Stage 3 results (individual rows or class/school summary rollups) and get an evidence-based, tiered intervention plan mapped to specific test items and learning competencies across Grades 7–10.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('RMA-Based Intervention Generator (KS3)')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Unpacking of Learning Competencies Generator</h3>
         <span class="mp-badge">All Subjects · v6.0</span>
         <p style="margin-top:8px">Unpacks Budget of Work (BoW) learning competencies into continuous, session-ready instructional days — complete with K, S, and A objectives, auto-calculated week labels, and difficulty analysis aligned to Bloom's Taxonomy and the MATATAG K–10 Curriculum. Works across all learning areas.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('Unpacking of Learning Competencies Generator')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>MC Test Generator (KSA Edition)</h3>
         <span class="mp-badge">DO 003 s. 2026 Compliant · v4.0</span>
         <p style="margin-top:8px">Turns your Unpacked LC table into a complete test package in two phases: Table of Specifications with a Pre-Assigned Answer Key Sequence first (for your review), then the print-ready Student Test Form, Answer Key, and the official AI Use Declaration (Annex A, DO 003 s. 2026). Now with 8 varied item structures (Scenario-Based, Data Interpretation, Error Identification, Assertion-Reason, and more), tier-based Philippine MIMAROPA contextualization, and Bloom's-to-item-type mapping — all auto-balanced per LC session.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('MC Test Generator (KSA Edition)')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>Lesson Plan Generator (ILAW-Aligned)</h3>
         <span class="mp-badge">DO 016 s.2026 · v4.0 Compressed Edition</span>
         <p style="margin-top:8px">Generates a complete 24-part lesson plan following the ILAW Framework (Intentions, Learning Experience, Assessing Learning, Ways Forward) — aligned with DO 016 s.2026 and the MATATAG Curriculum, from learning objectives down to formative assessment and reflection.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('Lesson Plan Generator (ILAW-Aligned)')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>SNED Individualized Education Plan (IEP) Generator</h3>
         <span class="mp-badge">SNED Edition · v7.0</span>
         <p style="margin-top:8px">Generates a complete Individualized Education Plan for learners with special needs, following the official SDO Romblon IEP template — with a built-in data privacy gate and grade-level recommendation step before the full IEP is produced. <strong>Includes 2 files:</strong> the master prompt and the Teacher Input Templates (fill these out first, then paste alongside the prompt in Claude). Use learner codes only — never full names, LRN, or contact details.</p>
         <button type="button" class="assess-btn" style="border:none;cursor:pointer;font-family:'Outfit',sans-serif" onclick="mpOpenModal('SNED Individualized Education Plan (IEP) Generator')">Access Master Prompts</button>
       </div>
       <div class="assess-card">
-        <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+        <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
         <h3>SNED Annual Learning Plan (ALP) Lesson Plan Generator</h3>
         <span class="mp-badge">SNED Edition · v1.1</span>
         <p style="margin-top:8px">Turns a learner's Annual Learning Plan (ALP) entries — modifications, accommodations, and target competencies — into session-ready lesson plans for SNED and receiving teachers, matched to the learner's functional level and disability profile.</p>
@@ -1472,7 +1487,7 @@ footer strong{color:var(--gold-light)}
             <pre>match /pages/{pageId} {
   allow read: if true;
   allow write: if request.auth != null
-    &amp;&amp; request.auth.token.email == "rogeliocandido294@gmail.com"
+    &amp;&amp; request.auth.token.email == "ILAGAY-DITO-ANG-ADMIN-EMAIL"
     &amp;&amp; request.auth.token.email_verified == true;
 }</pre>
           </details>
@@ -1798,7 +1813,15 @@ const firebaseConfig = {
   appId: "1:1032608605905:web:4a174946d09f8c429607f0",
   measurementId: "G-Y3YY1PHRRK"
 };
-const ADMIN_EMAILS = ["rogeliocandido294@gmail.com"];
+// Admin email is no longer written in plain text. The real protection is in the Firebase rules.
+const ADMIN_EMAIL_HASHES = ["c0524ad8b4e2e69e492bd237d94919b6fab5f46821ffcefe2bcf3b4eb3f7b6ec"];
+async function isAdminEmail(email){
+  try{
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(email||"").trim().toLowerCase()));
+    const hex = Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,"0")).join("");
+    return ADMIN_EMAIL_HASHES.includes(hex);
+  }catch(e){ return false; }
+}
 /* Apps Script Web App URL (nagtatapos sa /exec) para sa file uploads */
 const UPLOAD_URL = "https://script.google.com/macros/s/AKfycbxM_FFFmGatmSBS929rQLJAC2ro1VAZFllD8UwmhYUaSjIzES0m159cTPITFD-nOyEu/exec";
 
@@ -1895,7 +1918,7 @@ function renderPrompts(){
   $("#kbPromptsWrap").hidden = !data.prompts.length;
   $("#kbPrompts").innerHTML = data.prompts.map(p => `
     <div class="assess-card">
-      <div class="assess-icon"><img src="images/kabulig-mascot-icon.png" alt="KABULIG mascot"></div>
+      <div class="assess-icon"><img src="images/opt/mascot-icon.webp" alt="KABULIG mascot" width="44" height="44" loading="lazy" decoding="async"></div>
       <h3>${esc(p.name)}</h3>
       ${p.badge ? `<span class="mp-badge">${esc(p.badge)}</span>` : ""}
       <p style="margin-top:8px">${esc(p.desc)}</p>
@@ -2143,8 +2166,8 @@ $("#kbLogin").addEventListener("click", async () => {
     fs.onSnapshot(fs.query(fs.collection(fb.db,"pages"), fs.orderBy("order")), s => {
       data.pages = s.docs.map(d => ({id:d.id, ...d.data()})); renderPages(); },
       err => console.warn("pages:", err.message));
-    au.onAuthStateChanged(fb.auth, user => {
-      const ok = !!user && ADMIN_EMAILS.includes(user.email);
+    au.onAuthStateChanged(fb.auth, async user => {
+      const ok = !!user && await isAdminEmail(user.email);
       $("#kbAdminLink").hidden = !ok; $("#kbAdminBody").hidden = !ok;
       $("#kbLogin").textContent = user ? "Mag-logout" : "Admin login";
       $("#kbWho").textContent = ok ? "Naka-login bilang " + user.email : 'Mag-login muna gamit ang "Admin login" sa ibaba ng page.';
